@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Moonpetal Garden — a moonlit gardening game</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Moonpetal Garden — a moonlit gardening game: plant, water, harvest and squash pests across 21 days and three seasons.">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div id="stage">
+  <canvas id="garden" width="1280" height="800"></canvas>
+  <div id="fallback" hidden>
+    <p>Moonpetal Garden needs JavaScript and a canvas to grow.</p>
+  </div>
+  <noscript>
+    <p style="color:#e8ecff;font-family:Georgia,serif;text-align:center">Moonpetal Garden needs JavaScript enabled to play.</p>
+  </noscript>
+</div>
+<script src="src/rng.js"></script>
+<script src="src/catalog.js"></script>
+<script src="src/state.js"></script>
+<script src="src/sound.js"></script>
+<script src="src/render.js"></script>
+<script src="src/input.js"></script>
+<script src="src/shots.js"></script>
+<script src="src/main.js"></script>
+</body>
+</html>
